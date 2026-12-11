@@ -59,7 +59,7 @@ pytest = "^8.4.2"
 pytest-cov = "^7.1.0"
 pytest-mock = "^3.15.1"
 pytest-sugar = ">=1.1.1"
-pytest-xdist = {extras = ["psutil"], version = "^3.8.0"}
+pytest-xdist = {extras = ["psutil"], version = "^3.9.0"}
 sphinx = {extras = ["test"], version = ">=7.2,<10"}
 
 [tool.coverage.report]
